@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodShare Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h2>🍲 FoodShare Dashboard</h2>
+    <button onclick="logout()" style="width:auto;padding:10px 20px;">
+        Logout
+    </button>
+</header>
+
+<section>
+    <h1>Welcome to FoodShare!</h1>
+
+    <h2 id="userName"></h2>
+
+    <h3 id="userRole"></h3>
+
+    <p id="roleMessage"></p>
+
+    <br>
+
+    <a href="index.html" class="btn">Go to Food Donation Website</a>
+</section>
+
+<script src="auth.js"></script>
+
+<script>
+
+// Check Login Session
+
+const currentUser = JSON.parse(
+    localStorage.getItem("loggedInUser") || "null"
+);
+
+if (!currentUser) {
+    window.location.href = "login.html";
+} else {
+
+    document.getElementById("userName").textContent =
+        "Hello, " + currentUser.name;
+
+    document.getElementById("userRole").textContent =
+        "Your Role: " + currentUser.role;
+
+    const messages = {
+        Donor: "You can register and manage your food donations.",
+        NGO: "You can view available food and submit food requests.",
+        Admin: "You can manage platform activities.",
+        Delivery: "You can coordinate food collection and distribution."
+    };
+
+    document.getElementById("roleMessage").textContent =
+        messages[currentUser.role];
+}
+
+</script>
+
+</body>
+</html>

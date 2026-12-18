@@ -1,0 +1,135 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #176b45, #8bc34a);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 900px;
+    max-width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.welcome {
+    background: #176b45;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 45px;
+}
+
+.welcome h1 {
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+.welcome h2 {
+    margin-bottom: 15px;
+}
+
+.welcome p {
+    line-height: 1.7;
+}
+
+.form-box {
+    padding: 35px;
+}
+
+.tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.tabs button {
+    flex: 1;
+    background: #176b45;
+    color: white;
+    border: none;
+    padding: 12px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.form-box h2 {
+    text-align: center;
+    color: #176b45;
+    margin-bottom: 20px;
+}
+
+form input,
+form select {
+    width: 100%;
+    padding: 13px;
+    margin: 9px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+form button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 15px;
+    background: #176b45;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+form button:hover,
+.tabs button:hover {
+    background: #104d30;
+}
+
+#loginMessage,
+#registerMessage {
+    text-align: center;
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+.back {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #176b45;
+    text-decoration: none;
+}
+
+@media(max-width: 650px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome {
+        padding: 25px;
+        text-align: center;
+    }
+
+    .welcome h1 {
+        margin-bottom: 15px;
+    }
+
+    .form-box {
+        padding: 25px;
+    }
+}

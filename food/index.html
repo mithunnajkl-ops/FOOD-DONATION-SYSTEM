@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodShare - Food Donation System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Navigation -->
+<header>
+    <a href="login.html">Login / Register</a>
+    <h2>🍲 FoodShare</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#donate">Donate Food</a>
+        <a href="#available">Available Food</a>
+        <a href="#dashboard">Dashboard</a>
+    </nav>
+</header>
+
+<!-- Home Section -->
+<section id="home" class="hero">
+    <div>
+        <h1>Share Food, Spread Happiness</h1>
+        <p>
+            Connecting surplus food donors with NGOs,
+            orphanages and people in need.
+        </p>
+        <a href="#donate" class="btn">Donate Now</a>
+    </div>
+</section>
+
+<!-- About Section -->
+<section class="about">
+    <h2>Our Mission</h2>
+    <p>
+        FoodShare is a web-based food donation and distribution
+        management platform designed to reduce food wastage
+        and fight hunger by connecting food donors with
+        organizations and people in need.
+    </p>
+</section>
+
+<!-- Donation Form -->
+<section id="donate">
+    <h2>Register Food Donation</h2>
+
+    <form id="donationForm">
+
+        <input type="text" id="donor"
+        placeholder="Donor / Restaurant Name" required>
+
+        <select id="donorType" required>
+            <option value="">Select Donor Type</option>
+            <option>Restaurant</option>
+            <option>Hotel</option>
+            <option>Supermarket</option>
+            <option>Individual</option>
+        </select>
+
+        <input type="text" id="food"
+        placeholder="Food Name" required>
+
+        <input type="number" id="quantity"
+        placeholder="Quantity (in meals)" min="1" required>
+
+        <select id="foodType" required>
+            <option value="">Food Category</option>
+            <option>Vegetarian</option>
+            <option>Non-Vegetarian</option>
+            <option>Fruits</option>
+            <option>Bakery Items</option>
+            <option>Groceries</option>
+        </select>
+
+        <input type="text" id="location"
+        placeholder="Pickup Location" required>
+
+        <label>Food Expiry / Best Before Date</label>
+        <input type="datetime-local" id="expiry" required>
+
+        <button type="submit">Submit Donation</button>
+
+    </form>
+</section>
+
+<!-- Available Food -->
+<section id="available">
+    <h2>Available Food Donations</h2>
+
+    <div id="foodList" class="food-container">
+        <p>No food donations available yet.</p>
+    </div>
+</section>
+
+<!-- Food Request -->
+<section class="request">
+    <h2>Request Food</h2>
+
+    <form id="requestForm">
+
+        <input type="text" id="orgName"
+        placeholder="NGO / Orphanage Name" required>
+
+        <input type="text" id="contact"
+        placeholder="Contact Number" required>
+
+        <input type="text" id="requestedFood"
+        placeholder="Required Food" required>
+
+        <input type="number" id="people"
+        placeholder="Number of People" min="1" required>
+
+        <input type="text" id="requestLocation"
+        placeholder="Delivery Location" required>
+
+        <button type="submit">Submit Request</button>
+
+    </form>
+</section>
+
+<!-- Dashboard -->
+<section id="dashboard">
+    <h2>Donation Dashboard</h2>
+
+    <div class="dashboard-container">
+
+        <div class="stat">
+            <h3 id="totalDonations">0</h3>
+            <p>Total Donations</p>
+        </div>
+
+        <div class="stat">
+            <h3 id="totalMeals">0</h3>
+            <p>Total Meals</p>
+        </div>
+
+        <div class="stat">
+            <h3 id="totalRequests">0</h3>
+            <p>Food Requests</p>
+        </div>
+
+        <div class="stat">
+            <h3 id="completed">0</h3>
+            <p>Completed Donations</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <h3>🍲 FoodShare</h3>
+    <p>Together, let's reduce food waste and eliminate hunger.</p>
+    <p>© 2026 FoodShare. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
